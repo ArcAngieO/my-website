@@ -1,8 +1,5 @@
 Angie's World — cozy sage-green gaming website
 
-Link:
-https://arcangieo.github.io/my-website/
-
 Files:
 - index.html: website layout and content
 - style.css: responsive grid layout, botanical decoration, and colors
